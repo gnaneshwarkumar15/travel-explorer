@@ -1,0 +1,243 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI',sans-serif;
+  min-height:100vh;
+  background:
+  linear-gradient(
+  135deg,
+  rgba(15,23,42,0.95),
+  rgba(30,41,59,0.92),
+  rgba(51,65,85,0.9)
+  ),
+  url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  color:white;
+}
+
+a{
+  text-decoration:none;
+}
+
+nav{
+  width:95%;
+  max-width:1200px;
+  margin:20px auto;
+  padding:18px 35px;
+
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:20px;
+
+  display:flex;
+  gap:30px;
+  align-items:center;
+
+  box-shadow:
+  0 8px 32px rgba(0,0,0,0.35);
+}
+
+nav>a{
+  color:white;
+  font-weight:600;
+  font-size:16px;
+  transition:0.3s;
+}
+
+nav>a:hover{
+  color:#38bdf8;
+  transform:translateY(-2px);
+}
+
+main{
+  width:90%;
+  max-width:1200px;
+  margin:30px auto;
+}
+
+h1{
+  font-size:42px;
+  margin-bottom:15px;
+  text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.destinations{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fill,minmax(300px,1fr));
+
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,0.18);
+
+  border-radius:22px;
+
+  overflow:hidden;
+
+  transition:0.4s;
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card:hover{
+  transform:
+  translateY(-12px)
+  scale(1.02);
+
+  box-shadow:
+  0 20px 40px rgba(0,0,0,0.35);
+}
+
+.card>img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+
+  transition:0.5s;
+}
+
+.card:hover img{
+  transform:scale(1.08);
+}
+
+.card>h3{
+  padding:18px 18px 8px;
+  color:white;
+  font-size:24px;
+}
+
+.card>p{
+  padding:5px 18px;
+  color:#e2e8f0;
+}
+
+.card>a{
+  display:block;
+
+  margin:18px;
+
+  padding:12px;
+
+  text-align:center;
+
+  background:
+  linear-gradient(
+  135deg,
+  #06b6d4,
+  #3b82f6
+  );
+
+  color:white;
+
+  border-radius:12px;
+
+  font-weight:bold;
+
+  transition:0.3s;
+}
+
+.card>a:hover{
+  transform:scale(1.03);
+}
+
+.details{
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  border-radius:25px;
+
+  padding:30px;
+
+  box-shadow:
+  0 15px 35px rgba(0,0,0,0.35);
+}
+
+.details>img{
+  width:100%;
+  height:500px;
+
+  object-fit:cover;
+
+  border-radius:20px;
+
+  margin-bottom:25px;
+}
+
+.details h1{
+  margin-bottom:15px;
+}
+
+.details h3{
+  color:#38bdf8;
+  margin-top:20px;
+}
+
+.details p{
+  line-height:1.8;
+  color:#e2e8f0;
+}
+
+.details ul{
+  padding-left:20px;
+  margin-top:10px;
+}
+
+.details li{
+  margin-bottom:8px;
+  color:#e2e8f0;
+}
+
+.details::-webkit-scrollbar{
+  width:8px;
+}
+
+.details::-webkit-scrollbar-thumb{
+  background:#38bdf8;
+  border-radius:20px;
+}
+
+/* Hero Feeling */
+
+h1::after{
+  content:" 🌍";
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  h1{
+    font-size:32px;
+  }
+
+  .details>img{
+    height:280px;
+  }
+
+}
