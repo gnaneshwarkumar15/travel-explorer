@@ -1,10 +1,8 @@
 import { Routes, Route } from "react-router-dom";
-
 import Navbar from "./components/Navbar";
-
 import Home from "./pages/Home";
-import Destinations from "./pages/Destinations";
-import DestinationDetails from "./pages/DestinationDetails";
+import Products from "./pages/Products";
+import CategoryPage from "./pages/CategoryPage";
 
 function App() {
   return (
@@ -13,16 +11,8 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-
-        <Route
-          path="/destinations"
-          element={<Destinations />}
-        />
-
-        <Route
-          path="/destinations/:id"
-          element={<DestinationDetails />}
-        />
+        <Route path="/products" element={<Products />} />
+        <Route path="/category/:category" element={<CategoryPage />} />
       </Routes>
     </>
   );
